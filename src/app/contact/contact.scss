@@ -1,0 +1,107 @@
+    .contact{
+        display: flex;
+        justify-content: start;
+        gap: 1rem;
+        width: 100%;
+        height: 9rem;
+        background-color: white;
+    }
+    .part1{
+        font-size: 0.6rem;
+        color: grey;
+    }
+    .first-line{
+        width: 12rem;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        justify-content: start;
+        background-color: white;
+    }
+    .i{
+        display: flex;
+        gap: 1rem;
+
+        i{
+            transition: color 0.3s ease;
+            cursor: pointer;
+            &:hover{
+                color:oklch(65% .19 35) ;
+            }
+        }
+    }
+
+    .second-line{
+        width: 12rem;
+         padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        justify-content: start;
+        background-color: white;
+    }
+    .third-part{
+                width: 12rem;
+         padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        justify-content: start;
+        background-color: white;
+    }
+    .fourth-part{
+        width: 13rem;
+         padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        justify-content: start;
+        background-color: white;
+    }
+    .subscribe-container{
+        display: flex;
+        gap: 0.4rem;
+        .subscribe-input{
+            padding: 0.3rem 0.5rem;
+            width: 7rem;
+            border-radius: 0.4rem;
+            border: 1px grey solid;
+            background-color: rgb(244, 242, 242);
+            font-size: 0.6rem;
+            .subscribe-input::placeholder{
+                font-family: italic;
+            }
+
+        }
+        .subscribe{
+            font-size: 0.7rem;
+            padding: 0.4rem 0.5rem;
+            border-radius: 0.4rem;
+            border: none;
+            color: white;
+            background-color:oklch(65% .19 35) ;
+             transition: background-color 0.3s ease;
+            cursor: pointer;
+            &:hover{
+                background-color:oklch(71.531% 0.14916 35.09) ;
+            }
+        }
+    }
+     .maker{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 5rem;
+        background-color: white;
+        text-decoration: underline;
+        span{
+            color:oklch(65% .19 35) ;
+            
+        }
+    }
+    hr {
+  border: none;
+  border-top: 1px solid rgb(231, 230, 230);
+}

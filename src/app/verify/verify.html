@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="register-container">
+        <h3 class="create">Verify Your Email</h3>
+        <p  class="create join">We sent a 6-digit code to {{email}}</p>
+        <div class="email-container">
+        <label class="email">Verification Code</label>
+        <input type="text"  class="email-input" [(ngModel)]="code" placeholder="Enter 6-digit code">
+             <button   (click)="verify()"   class="submit">Verify</button>
+        </div>
+        <div class="recieve">
+            <p class="didnot">Didn't recive code?</p>
+            <p>Resend Code</p>
+        </div>
+        </div>
+
+
+
+
+</body>
+</html>
+
+

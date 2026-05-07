@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="register-container">
+        <h3 class="create">Create account</h3>
+        <p  class="create join">Join us today</p>
+        <div class="fullname">
+            <div class="part1">
+            <label class="FirstName">First Name</label>
+            <input type="text" class="firstname" [(ngModel)]="firstName" placeholder="Nika">
+            </div>
+            <div class="part2">
+                <label class="LastName">Last Name</label>
+                <input type="text" class="lastname" [(ngModel)]="lastName" placeholder="lursmana">
+            </div>
+        </div>
+        <div class="email-container">
+<label class="email">Email</label>
+<input type="text" [(ngModel)]="email" class="email-input" placeholder="you@gmail.com">
+        </div>
+        <div class="password-container">
+<label class="password">Password</label>
+<input type="text" [(ngModel)]="password" class="password-input" placeholder="........">
+        <div class="validation">
+        <li>At least 8 characters</li>
+        <li>Uppercase and lowercase letters</li>
+        <li>At least one number</li>
+        </div>
+                <button (click)="register()" class="submit">Create account</button>
+                <p class="gosignin">Arleady have an account? <span routerLink="/logIn">Sign in</span></p>
+        </div>
+
+
+
+</div>
+</body>
+</html>
+
+
+
