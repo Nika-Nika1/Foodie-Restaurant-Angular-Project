@@ -26,7 +26,7 @@ verify(){
      if(response.data.accessToken){
       let accessToken = response.data.accessToken 
       localStorage.setItem('accessToken',accessToken)
-     if(localStorage.getItem('accessToken')) this.router.navigate(["/"])
+      if(localStorage.getItem('accessToken')){ window.location.href = '/'}
      }
      
     },

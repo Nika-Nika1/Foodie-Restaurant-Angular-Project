@@ -6,6 +6,8 @@ import { combineLatest } from 'rxjs';
 import { Register } from './register/register';
 import { LogIn } from './log-in/log-in';
 import { Verify } from './verify/verify';
+import { Profile } from './profile/profile';
+import { ForgotPassword } from './forgot-password/forgot-password';
 
 export const routes: Routes = [
     {
@@ -30,5 +32,13 @@ export const routes: Routes = [
     },
     {   path:"verify",
         component:Verify
+    },
+    {
+        path:"profile",
+        component:Profile
+    },
+    {
+        path:"forgot-password",
+        component:ForgotPassword
     }
 ];

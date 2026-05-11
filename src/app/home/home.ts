@@ -4,10 +4,11 @@ import { RestaurantService } from '../restaurant-service';
 import { Product } from '../restaurant-interface';
 import { Contact } from '../contact/contact';
 import { CurrencyPipe } from '@angular/common';
+import { Navigation } from "../navigation/navigation";
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink,RouterLinkWithHref,RouterOutlet,Contact,CurrencyPipe],
+  imports: [RouterLink, RouterLinkWithHref, RouterOutlet, Contact, CurrencyPipe, Navigation],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })

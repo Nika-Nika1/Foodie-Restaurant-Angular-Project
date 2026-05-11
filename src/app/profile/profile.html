@@ -1,0 +1,106 @@
+<app-navigation></app-navigation>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Profile Settings</h2>
+        <div class="buttons">
+            <button   [class.active]="selected === 'personal'"   (click)="selected = 'personal'"           class="personal">Personal Info</button>
+            <button      [class.active]="selected === 'passwordChange'"    (click)="selected = 'passwordChange'"       class="passwordChange">Password Change</button>
+            <button         [class.active]="selected === 'deleteAcc'"    (click)="selected = 'deleteAcc'" class="deleteAcc">Account Settings</button>
+        </div>
+        @if(selected === 'personal'){
+            <div class="info">
+            <div class="img-part">
+                  <h5>Personal information</h5>
+            <p class="welcome">Update your personal details</p>
+            <img  class="profilePicture" src="{{tempProfile}}" alt="" >
+            <div class="picture">
+                <label for="" >Picture</label>
+                <input type="text" [(ngModel)]="picture" placeholder="Enter Url of photo">
+            </div>
+            
+            </div>
+
+
+                    <div class="fullname">
+            <div class="part1">
+            <label class="FirstName">First Name</label>
+            <input type="text" class="firstname" [(ngModel)]="firstName" placeholder="Nika">
+            </div>
+            <div class="part2">
+                <label class="LastName">Last Name</label>
+                <input type="text" class="lastname" [(ngModel)]="lastName" placeholder="lursmana">
+            </div>
+        </div> 
+
+          <div class="email-container">
+<label class="email">Email</label>
+<input type="text"  class="email-input" placeholder="you@gmail.com"   [value]="email"  disabled>
+        </div>
+                  <div class="phone-container">
+<label class="phone">Phone number</label>
+<input type="text"  class="phone-input" [(ngModel)]="phoneNumber">
+        </div>
+
+                          <div class="adress-container">
+<label class="adress">Adress</label>
+<input type="text"  class="adress-input" [(ngModel)]="address">
+        </div>
+
+
+                          <div class="age-container">
+<label class="age">Age</label>
+<input type="text"  class="age-input" [(ngModel)]="age">
+        </div>
+<div class=" part">
+            <button (click)="editUser()" class="submit">Save Changes</button>   
+        <button (click)="logOut()" class="danger">Log out</button> 
+</div>  
+</div>
+    
+}@else if(selected ==='passwordChange'){
+            <div class="info2">
+                  <h5>Change Password </h5>
+            <p class="welcome">Update your password</p>
+          <div class="email-container">
+<label class="email">Current Password</label>
+<input type="text"  class="email-input" [(ngModel)]="oldPassword">
+        </div>
+                  <div class="phone-container">
+<label class="phone">New Password</label>
+<input type="text"  class="phone-input" [(ngModel)]="newPassword">
+        </div>
+
+
+
+
+<div class="age-container">
+<label class="age">Confirm New Password</label>
+<input type="text"  class="age-input" [(ngModel)]="confirmPassword">
+        </div>
+
+        <button  class="update" (click)="changePassword()">Update password</button>   
+</div>
+        }@else if(selected === 'deleteAcc'){
+             <div class="info2">
+                  <h5>Account Settings </h5>
+            <p class="welcome">Manage your account</p>
+            <div class="delete">
+<h4 class="attempt">Danger Zone</h4>
+<p class="welcome">Once you delete your account, there is no going back. Please be certain.</p>
+
+        <button  class="danger" (click)="deleteAcc()">Delete Account</button>  
+            </div> 
+</div>
+        }
+    </div>
+</body>
+</html>
+<app-contact></app-contact>

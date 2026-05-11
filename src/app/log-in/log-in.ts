@@ -1,12 +1,12 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RestaurantService } from '../restaurant-service';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { environment } from '../../environments/environment.development';
 
 @Component({
   selector: 'app-log-in',
-  imports: [FormsModule],
+  imports: [FormsModule, RouterLink],
   templateUrl: './log-in.html',
   styleUrl: './log-in.scss',
 })
@@ -24,9 +24,17 @@ signIn(){
     password:this.password
   }).subscribe({
     next: (data) => {
+      console.log(data);
+      
 localStorage.setItem('accessToken',data.data.accessToken)
+localStorage.setItem('email',this.email)
           if(localStorage.getItem('accessToken')){ window.location.href = '/'}
     }
   })
+}
+
+
+forgotPassword(){
+  this.router.navigate(["/forgotPassword"])
 }
 }

@@ -139,3 +139,11 @@ background-color: rgb(243, 240, 240);
         }
     }
 }
+.forgot{
+    color: orangered;
+    font-size: 0.7rem;
+    cursor: pointer;
+    &:hover{
+        text-decoration: underline;
+    }
+}

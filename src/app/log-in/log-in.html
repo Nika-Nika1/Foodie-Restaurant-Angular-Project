@@ -18,11 +18,11 @@
         <label class="password">Password</label>
         <input type="text" [(ngModel)]="password" class="password-input" placeholder="........">
                  <div class="remember">
-                    <input class="check" type="checkbox">
+                    <p class="forgot" routerLink="/forgot-password">Forgot password?</p>
                  </div>
                 <button (click)="signIn()" class="submit">Sign in</button>
                 <p class="gosignin">or</p>
-                <p class="gosignin">Dont have an account? <span routerLink="/logIn">Sign up</span></p>
+                <p class="gosignin">Dont have an account? <span routerLink="/register">Sign up</span></p>
         </div>
 
 

@@ -41,4 +41,25 @@ export interface Login{
     email:string
     password:string
 }
+export interface ChangePassword{
+    oldPassword:string
+    newPassword:string
+    confirmPassword:string
+}
+export interface editUser{
+  firstName: string,
+  lastName: string,
+  phoneNumber: number,
+  picture: string,
+  address: string,
+  age: number
+}
+export interface User {
+  firstName: string,
+  lastName: string,
+  phoneNumber: number,
+  picture: string,
+  address: string,
+  age: number
+}
 

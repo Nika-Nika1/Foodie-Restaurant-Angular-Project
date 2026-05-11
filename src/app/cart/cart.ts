@@ -5,10 +5,11 @@ import { Basket, Product } from '../restaurant-interface';
 import { Router, RouterLink, RouterOutlet } from "@angular/router";
 import { Contact } from "../contact/contact";
 import { CurrencyPipe } from '@angular/common';
+import { Navigation } from "../navigation/navigation";
 
 @Component({
   selector: 'app-cart',
-  imports: [RouterLink, Contact,CurrencyPipe],
+  imports: [RouterLink, Contact, CurrencyPipe, Navigation],
   templateUrl: './cart.html',
   styleUrl: './cart.scss',
 })
@@ -29,6 +30,7 @@ export class Cart implements OnInit{
     console.log(this.cart())
     
   }
+  picture = localStorage.getItem('img')
   ngOnInit(): void {
     console.log(localStorage.getItem('accessToken'));
     
